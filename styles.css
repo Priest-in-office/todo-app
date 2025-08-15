@@ -84,3 +84,6 @@ ul li.checked {
   text-decoration: line-through;
   color: #555;
 }
+ul li.checked::before {
+  background-image: url('/images/checked.png');
+}
